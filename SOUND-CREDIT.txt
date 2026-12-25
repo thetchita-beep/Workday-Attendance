@@ -1,0 +1,3 @@
+Gentle notification sound
+Source: https://frema.itlibra.com/en/asset/se-notification
+License: CC0 1.0

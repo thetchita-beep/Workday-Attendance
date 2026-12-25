@@ -1,0 +1,9 @@
+{
+  "name": "workday-attendance-postgres",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Attendance evaluation workspace with PostgreSQL storage",
+  "scripts": {"start": "node server.cjs"},
+  "engines": {"node": ">=20"},
+  "dependencies": {"pg": "^8.13.1"}
+}
